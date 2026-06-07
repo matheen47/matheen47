@@ -1,0 +1,6 @@
+{
+  "name": "Second Hand Marketplace",
+  "description": "ระบบซื้อขายสินค้ามือสอง - แพลตฟอร์มสำหรับซื้อขายสินค้า ค้นหาหมวดหมู่ ตรวจสอบสถานะ และติดต่อผู้ขายได้ทันที",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
